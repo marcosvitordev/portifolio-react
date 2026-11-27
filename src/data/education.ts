@@ -33,6 +33,12 @@ export const education: Education[] = [
 
 export const certifications: Certification[] = [
   {
+    name: 'Bradesco - Agentes de IA do Zero a Prática',
+    issuer: 'DIO',
+    period: '2026',
+    workload: '55h',
+  },
+  {
     name: 'Desenvolvimento Web Completo',
     issuer: 'Udemy',
     period: '2025 — 2026',
