@@ -1324,6 +1324,31 @@
     text-align: center;
   }
 
+  :root[data-theme='cyber'] .hero-actions {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+
+  :root[data-theme='cyber'] .hero-actions > .button,
+  :root[data-theme='cyber'] .hero-actions > .text-link {
+    grid-column: auto;
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+    padding-inline: 0.2rem;
+    font-size: clamp(0.55rem, 2.4vw, 0.68rem);
+    white-space: nowrap;
+  }
+
+  :root[data-theme='cyber'] .hero-actions > .button svg,
+  :root[data-theme='cyber'] .hero-actions > .text-link svg {
+    width: 0.85rem;
+    height: 0.85rem;
+    flex: 0 0 auto;
+  }
+
   :root[data-theme='cyber'] .hero-social-icons {
     grid-column: 1;
     grid-row: 2;
