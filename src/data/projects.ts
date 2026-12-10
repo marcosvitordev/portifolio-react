@@ -194,8 +194,6 @@
 //   },
 // ];
 
-
-
 import portfolioImage from '@/assets/imgProjetos/projeto5.png';
 import medicalImage from '@/assets/imgProjetos/projeto6.png';
 import medicationImage from '@/assets/imgProjetos/projeto8.png';
@@ -208,7 +206,6 @@ import axionLojasImage from '@/assets/imgProjetos/projeto10.png';
 import senaDeliveryImage from '@/assets/imgProjetos/projeto11.png';
 import doceGestaoImage from '@/assets/imgProjetos/projeto12.png';
 
-
 // import portfolioImage from '@/assets/imgProjetos/projeto1.png';
 // import medicalImage from '@/assets/imgProjetos/projeto1.png';
 // import medicationImage from '@/assets/imgProjetos/projeto1.png';
@@ -220,8 +217,6 @@ import doceGestaoImage from '@/assets/imgProjetos/projeto12.png';
 // import axionLojasImage from '@/assets/imgProjetos/projeto1.png';
 // import senaDeliveryImage from '@/assets/imgProjetos/projeto1.png';
 // import doceGestaoImage from '@/assets/imgProjetos/projeto1.png';
-
-
 
 import type { Project, ProjectCategory } from '@/types/portfolio';
 
@@ -245,8 +240,7 @@ export const projects: Project[] = [
     description:
       'O SGMM evoluiu de uma solução concentrada em cadastro e regulação para uma plataforma que acompanha toda a linha assistencial. O mesmo atendimento preserva os vínculos entre paciente, município, instituto, profissional, agenda, prontuário, documentos e conclusão clínica, incluindo operação itinerante em locais com conectividade limitada.',
     image: medicalImage,
-    imageAlt:
-      'Dashboard institucional do Sistema de Gestão Médica Municipal',
+    imageAlt: 'Dashboard institucional do Sistema de Gestão Médica Municipal',
     technologies: [
       'Next.js',
       'Node.js',
@@ -317,8 +311,7 @@ export const projects: Project[] = [
     description:
       'Plataforma de comércio eletrônico desenvolvida pela Axion Software para permitir que empreendedores criem e gerenciem suas próprias lojas virtuais. Utiliza uma arquitetura multi-tenant com identificação por domínio verificado e isolamento de dados entre lojistas. O sistema centraliza catálogo de produtos, variantes, estoque transacional, reservas, carrinho, pedidos, cupons, negociações, atendimento em tempo real e gestão de equipes. Conta com painel administrativo para gerenciamento de lojas, assinaturas e relatórios, além de um adaptador de integração com Mercado Pago por lojista, sujeito à configuração e homologação. Sua arquitetura utiliza processamento assíncrono, comunicação em tempo real, controle de concorrência e testes automatizados.',
     image: axionLojasImage,
-    imageAlt:
-      'Dashboard administrativo e vitrine virtual da plataforma Axion Lojas',
+    imageAlt: 'Dashboard administrativo e vitrine virtual da plataforma Axion Lojas',
     technologies: [
       'Next.js',
       'React',
@@ -342,8 +335,7 @@ export const projects: Project[] = [
       'Playwright',
     ],
     categories: ['Full Stack', 'Sistemas'],
-    repositoryUrl:
-      'https://github.com/marcosvitordev/axion-lojas',
+    repositoryUrl: 'https://github.com/marcosvitordev/axion-lojas',
     status: 'Em evolução',
     year: 2026,
     featured: true,
@@ -397,8 +389,7 @@ export const projects: Project[] = [
       'pnpm',
     ],
     categories: ['Full Stack', 'Sistemas'],
-    repositoryUrl:
-      'https://github.com/AxionSoftware-Org/doce-gestao',
+    repositoryUrl: 'https://github.com/AxionSoftware-Org/doce-gestao',
     status: 'Em evolução',
     year: 2026,
     featured: true,
@@ -453,8 +444,7 @@ export const projects: Project[] = [
       'Google Forms API',
     ],
     categories: ['Full Stack', 'Sistemas'],
-    repositoryUrl:
-      'https://github.com/marcosvitordev/sistema-escola',
+    repositoryUrl: 'https://github.com/marcosvitordev/sistema-escola',
     status: 'Em evolução',
     year: 2026,
     featured: true,
@@ -474,20 +464,18 @@ export const projects: Project[] = [
       'Controle de acesso e permissões por perfil',
       'Proteção contra conflitos de sincronização',
       'Testes automatizados de integração e interface',
-      'Interface responsiva com temas claro e escuro',
+      'Interface responsiva com tema cyber consistente',
     ],
   },
 
   {
     id: 'medication-scheduler',
     title: 'Medication Scheduler System',
-    summary:
-      'Aprazamento de medicamentos guiado pela rotina do paciente e regras clínicas.',
+    summary: 'Aprazamento de medicamentos guiado pela rotina do paciente e regras clínicas.',
     description:
       'Sistema full stack que gera calendários posológicos, calcula intervalos e previne conflitos com jejum e refeições. A API inclui autenticação, auditoria e controle de sessão; o front-end oferece um workspace operacional.',
     image: medicationImage,
-    imageAlt:
-      'Dashboard do Sistema AT com pacientes, rotinas, prescrições e calendário',
+    imageAlt: 'Dashboard do Sistema AT com pacientes, rotinas, prescrições e calendário',
     technologies: [
       'Next.js',
       'NestJS',
@@ -498,8 +486,7 @@ export const projects: Project[] = [
       'JWT',
     ],
     categories: ['Full Stack', 'Sistemas'],
-    repositoryUrl:
-      'https://github.com/marcosvitordev/medication-scheduler-system',
+    repositoryUrl: 'https://github.com/marcosvitordev/medication-scheduler-system',
     status: 'Em evolução',
     featured: true,
     highlights: [
@@ -520,17 +507,9 @@ export const projects: Project[] = [
     image: managementImage,
     imageAlt:
       'Dashboard do Átrio Gestão com indicadores patrimoniais, gráficos e navegação lateral',
-    technologies: [
-      'Python',
-      'CustomTkinter',
-      'SQLite',
-      'Pillow',
-      'ReportLab',
-      'PyInstaller',
-    ],
+    technologies: ['Python', 'CustomTkinter', 'SQLite', 'Pillow', 'ReportLab', 'PyInstaller'],
     categories: ['Desktop', 'Sistemas'],
-    repositoryUrl:
-      'https://github.com/marcosvitordev/Sistema_de_gestao_python',
+    repositoryUrl: 'https://github.com/marcosvitordev/Sistema_de_gestao_python',
     status: 'Concluído',
     featured: true,
     highlights: [
@@ -618,90 +597,50 @@ export const projects: Project[] = [
   {
     id: 'portfolio-react',
     title: 'Portfólio Pessoal',
-    summary:
-      'Experiência web responsiva para apresentar trajetória, tecnologias e projetos.',
+    summary: 'Experiência web responsiva para apresentar trajetória, tecnologias e projetos.',
     description:
-      'Este portfólio reúne projetos, formação e canais de contato em uma interface acessível, responsiva e preparada para temas claro e escuro.',
+      'Este portfólio reúne projetos, formação e canais de contato em uma interface acessível, responsiva e com tema cyber consistente.',
     image: portfolioImage,
-    imageAlt:
-      'Versão anterior do portfólio pessoal de Marcos Vitor',
-    technologies: [
-      'React',
-      'TypeScript',
-      'Vite',
-      'CSS',
-      'EmailJS',
-    ],
+    imageAlt: 'Versão anterior do portfólio pessoal de Marcos Vitor',
+    technologies: ['React', 'TypeScript', 'Vite', 'CSS', 'EmailJS'],
     categories: ['Front-end'],
-    repositoryUrl:
-      'https://github.com/marcosvitordev/portifolio-react',
-    demoUrl:
-      'https://marcosvitordev.netlify.app/',
+    repositoryUrl: 'https://github.com/marcosvitordev/portifolio-react',
+    demoUrl: 'https://marcosvitordev.netlify.app/',
     status: 'Em evolução',
     featured: true,
-    highlights: [
-      'Design responsivo',
-      'Acessibilidade',
-      'SEO',
-      'Formulário com EmailJS',
-    ],
+    highlights: ['Design responsivo', 'Acessibilidade', 'SEO', 'Formulário com EmailJS'],
   },
 
   {
     id: 'catalogo-produtos',
     title: 'Catálogo de Produtos Web',
-    summary:
-      'Projeto acadêmico de catálogo com CRUD de produtos e banco relacional.',
+    summary: 'Projeto acadêmico de catálogo com CRUD de produtos e banco relacional.',
     description:
       'Projeto final da WebAcademy EAD, realizada em parceria com UFAC, Motorola, Flextronics e Fundape, com back-end Node.js/Express, MySQL e interface Alpine.js.',
     image: catalogImage,
-    imageAlt:
-      'Interface do catálogo de produtos desenvolvido na WebAcademy',
-    technologies: [
-      'Node.js',
-      'Express.js',
-      'MySQL',
-      'JavaScript',
-      'Alpine.js',
-      'Scrum',
-    ],
+    imageAlt: 'Interface do catálogo de produtos desenvolvido na WebAcademy',
+    technologies: ['Node.js', 'Express.js', 'MySQL', 'JavaScript', 'Alpine.js', 'Scrum'],
     categories: ['Full Stack', 'Acadêmicos'],
-    repositoryUrl:
-      'https://github.com/webacademyufac/hands-on-ead-moto-g',
+    repositoryUrl: 'https://github.com/webacademyufac/hands-on-ead-moto-g',
     status: 'Concluído',
     featured: false,
-    highlights: [
-      'CRUD de produtos',
-      'Banco MySQL',
-      'Trabalho em equipe com Scrum',
-    ],
+    highlights: ['CRUD de produtos', 'Banco MySQL', 'Trabalho em equipe com Scrum'],
   },
 
   {
     id: 'jogo-memoria-2022',
     title: 'Jogo da Memória — Copa 2022',
-    summary:
-      'Aplicativo Android criado em equipe para exercitar lógica e interfaces mobile.',
+    summary: 'Aplicativo Android criado em equipe para exercitar lógica e interfaces mobile.',
     description:
       'Jogo da memória temático desenvolvido em Java e Android Studio, com manipulação de componentes visuais, eventos e lógica de correspondência de cartas.',
     image: memoryGameImage,
-    imageAlt:
-      'Tela do jogo da memória com tema da Copa do Mundo de 2022',
-    technologies: [
-      'Java',
-      'Android Studio',
-      'XML',
-    ],
+    imageAlt: 'Tela do jogo da memória com tema da Copa do Mundo de 2022',
+    technologies: ['Java', 'Android Studio', 'XML'],
     categories: ['Mobile', 'Acadêmicos'],
-    repositoryUrl:
-      'https://github.com/Solar-Software-Laboratory/Qatar-2022-Jogo-da-Memoria',
+    repositoryUrl: 'https://github.com/Solar-Software-Laboratory/Qatar-2022-Jogo-da-Memoria',
     status: 'Concluído',
     year: 2022,
     featured: false,
-    highlights: [
-      'Lógica de jogo',
-      'Interface Android',
-      'Desenvolvimento em equipe',
-    ],
+    highlights: ['Lógica de jogo', 'Interface Android', 'Desenvolvimento em equipe'],
   },
 ];

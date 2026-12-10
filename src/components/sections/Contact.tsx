@@ -1,5 +1,6 @@
 import { ArrowUpRight, MapPin } from 'lucide-react';
 import { Icon } from '@/components/common/Icon';
+import { CyberBackdrop } from '@/components/cyber/CyberBackdrop';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { ContactForm } from '@/components/contact/ContactForm';
 import { contactChannels } from '@/data/socialLinks';
@@ -7,6 +8,7 @@ import { contactChannels } from '@/data/socialLinks';
 export default function Contact() {
   return (
     <section className="section contact-section" id="contact" aria-labelledby="contact-title">
+      <CyberBackdrop variant="grid" />
       <div className="container">
         <SectionHeading
           id="contact-title"

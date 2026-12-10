@@ -1,8 +1,12 @@
 import { BriefcaseBusiness, Check } from 'lucide-react';
+import { useState } from 'react';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { experiences } from '@/data/experience';
 
 export function Experience() {
+  const [showAllExperiences, setShowAllExperiences] = useState(false);
+  const visibleExperiences = showAllExperiences ? experiences : experiences.slice(0, 4);
+
   return (
     <section className="section" id="experience" aria-labelledby="experience-title">
       <div className="container">
@@ -15,7 +19,7 @@ export function Experience() {
         />
 
         <div className="timeline">
-          {experiences.map((experience, index) => (
+          {visibleExperiences.map((experience, index) => (
             <article className="timeline-item" key={experience.id}>
               <div className="timeline-marker">
                 <BriefcaseBusiness aria-hidden="true" />
@@ -48,6 +52,16 @@ export function Experience() {
               </div>
             </article>
           ))}
+          {experiences.length > 4 ? (
+            <button
+              type="button"
+              className="button button--secondary experience-show-all"
+              aria-expanded={showAllExperiences}
+              onClick={() => setShowAllExperiences((show) => !show)}
+            >
+              {showAllExperiences ? 'Mostrar menos' : 'Ver todas as experiências'}
+            </button>
+          ) : null}
         </div>
       </div>
     </section>

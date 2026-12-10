@@ -5,10 +5,12 @@ import { skillCategories, skills, type SkillCategory } from '@/data/skills';
 
 export function Skills() {
   const [activeCategory, setActiveCategory] = useState<SkillCategory>('Todos');
-  const visibleSkills = useMemo(
+  const [showAllSkills, setShowAllSkills] = useState(false);
+  const filteredSkills = useMemo(
     () => skills.filter((skill) => activeCategory === 'Todos' || skill.category === activeCategory),
     [activeCategory],
   );
+  const visibleSkills = showAllSkills ? filteredSkills : filteredSkills.slice(0, 15);
 
   return (
     <section className="section" id="skills" aria-labelledby="skills-title">
@@ -50,6 +52,16 @@ export function Skills() {
             </article>
           ))}
         </div>
+        {filteredSkills.length > 15 ? (
+          <button
+            type="button"
+            className="button button--secondary skills-show-all"
+            aria-expanded={showAllSkills}
+            onClick={() => setShowAllSkills((show) => !show)}
+          >
+            {showAllSkills ? 'Mostrar menos' : 'Ver todas as tecnologias'}
+          </button>
+        ) : null}
       </div>
     </section>
   );

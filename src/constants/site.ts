@@ -12,5 +12,6 @@ export const SITE = {
 } as const;
 
 export const STORAGE_KEYS = {
-  theme: 'marcos-portfolio-theme',
+  bootSeen: 'marcos-portfolio-boot-seen',
+  musicVolume: 'marcos-portfolio-music-volume',
 } as const;

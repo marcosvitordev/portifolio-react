@@ -9,6 +9,12 @@ interface ProjectCardProps {
 export function ProjectCard({ project, onOpen }: ProjectCardProps) {
   return (
     <article className="project-card">
+      <div className="window-bar" aria-hidden="true">
+        <i />
+        <i />
+        <i />
+        <span>~/projetos/{project.id}</span>
+      </div>
       <div className="project-image">
         <img src={project.image} alt={project.imageAlt} loading="lazy" width="960" height="560" />
         <div className="project-badges">

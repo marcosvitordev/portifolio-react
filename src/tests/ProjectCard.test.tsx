@@ -7,12 +7,12 @@ describe('ProjectCard', () => {
   it('exibe link de repositório válido e abre detalhes', async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
-    const project = projects.find((item) => item.id === 'centro-pokemon');
+    const project = projects.find((item) => item.id === 'medication-scheduler');
     expect(project).toBeDefined();
     if (!project) return;
 
     render(<ProjectCard project={project} onOpen={onOpen} />);
-    expect(screen.getByRole('link', { name: /código de centro pokémon/i })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /código de medication scheduler/i })).toHaveAttribute(
       'href',
       project.repositoryUrl,
     );

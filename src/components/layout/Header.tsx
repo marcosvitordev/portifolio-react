@@ -1,13 +1,15 @@
-import { Menu, X } from 'lucide-react';
+import { Menu, SquareTerminal, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { ThemeToggle } from '@/components/common/ThemeToggle';
 import { navigationItems } from '@/data/navigation';
 import { useScrollSpy } from '@/hooks/useScrollSpy';
-import { useTheme } from '@/hooks/useTheme';
 
-export function Header() {
+interface HeaderProps {
+  terminalOpen?: boolean;
+  onToggleTerminal?: () => void;
+}
+
+export function Header({ terminalOpen = false, onToggleTerminal }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
-  const { theme, toggleTheme } = useTheme();
   const activeSection = useScrollSpy(navigationItems.map((item) => item.sectionId));
 
   useEffect(() => {
@@ -22,7 +24,10 @@ export function Header() {
     <header className="site-header">
       <nav className="header-inner container" aria-label="Navegação principal">
         <a className="brand" href="#home" aria-label="Marcos Vitor — início">
-          marcosvitordev
+          <span className="brand-prompt" aria-hidden="true">
+            &gt;{' '}
+          </span>
+          Marcos Vitor.exe
         </a>
 
         <div className={`nav-panel${menuOpen ? ' is-open' : ''}`} id="main-navigation">
@@ -55,7 +60,21 @@ export function Header() {
         ) : null}
 
         <div className="header-actions">
-          <ThemeToggle theme={theme} onToggle={toggleTheme} />
+          <span className="header-status cyber-only" aria-hidden="true">
+            <i /> online
+          </span>
+          {onToggleTerminal ? (
+            <button
+              type="button"
+              className="icon-button terminal-toggle cyber-only"
+              onClick={onToggleTerminal}
+              aria-label={terminalOpen ? 'Fechar terminal interativo' : 'Abrir terminal interativo'}
+              aria-expanded={terminalOpen}
+              title="Terminal interativo"
+            >
+              <SquareTerminal aria-hidden="true" />
+            </button>
+          ) : null}
           <button
             type="button"
             className="icon-button menu-toggle"

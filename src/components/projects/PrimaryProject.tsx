@@ -30,6 +30,12 @@ const projectPillars = [
 export function PrimaryProject({ project, onOpen }: PrimaryProjectProps) {
   return (
     <article className="primary-project" aria-labelledby="primary-project-title">
+      <div className="window-bar" aria-hidden="true">
+        <i />
+        <i />
+        <i />
+        <span>~/projetos/{project.id} — destaque</span>
+      </div>
       <div className="primary-project-preview">
         <img src={project.image} alt={project.imageAlt} width="1920" height="922" loading="lazy" />
         <span>Interface real do produto</span>

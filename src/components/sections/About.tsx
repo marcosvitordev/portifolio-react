@@ -1,5 +1,6 @@
 import { Code2, GraduationCap, MapPinned, Target } from 'lucide-react';
-import aboutImage from '@/assets/foto1.png';
+import aboutImage from '@/assets/foto1.webp';
+import { HudPortrait } from '@/components/cyber/HudPortrait';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { CompanyCard } from '@/components/sections/CompanyCard';
 
@@ -13,21 +14,14 @@ export function About() {
   return (
     <section className="section section--muted" id="about" aria-labelledby="about-title">
       <div className="container">
-        <SectionHeading
-          id="about-title"
-          eyebrow="Sobre mim"
-          title="Um pouco sobre minha trajetória"
-          description="Formação, experiência e o caminho que venho construindo no desenvolvimento de software."
-        />
-
-        <div className="about-grid">
+        <div className="about-layout">
           <div className="about-image-wrap">
-            <img
+            <HudPortrait
               src={aboutImage}
               alt="Retrato profissional de Marcos Vitor"
-              width="648"
-              height="976"
-              loading="lazy"
+              width={720}
+              height={900}
+              shape="frame"
             />
             <div className="about-location">
               <MapPinned aria-hidden="true" />
@@ -39,8 +33,15 @@ export function About() {
             </div>
           </div>
 
+          <SectionHeading
+            id="about-title"
+            eyebrow="Sobre mim"
+            title="Um pouco sobre minha trajetória"
+            description="Formação, experiência e o caminho que venho construindo no desenvolvimento de software."
+          />
+
           <div className="about-content">
-            <span className="eyebrow">Desde 2020 no desenvolvimento web</span>
+            <span className="eyebrow about-kicker">Desde 2020 no desenvolvimento web</span>
             <h3>Desenvolvimento de software, aprendizado e tecnologia.</h3>
             <p>
               Sou Analista de Sistemas, formado em Análise e Desenvolvimento de Sistemas pelo IFAC e
@@ -63,8 +64,11 @@ export function About() {
               ))}
             </div>
           </div>
+
+          <div className="about-company">
+            <CompanyCard />
+          </div>
         </div>
-        <CompanyCard />
       </div>
     </section>
   );

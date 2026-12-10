@@ -233,11 +233,16 @@
   animation: nudge 1.8s ease-in-out infinite;
 }
 
-.about-grid {
+.about-grid,
+.about-layout {
   display: grid;
-  align-items: center;
+  align-items: start;
   gap: clamp(2.5rem, 7vw, 6rem);
-  grid-template-columns: minmax(17rem, 0.78fr) minmax(0, 1.22fr);
+  grid-template-columns: minmax(17rem, 0.78fr) minmax(0, 1.22fr) minmax(0, 0.9fr);
+}
+
+.about-layout {
+  grid-template-columns: 1fr 1fr 1fr;
 }
 
 .about-image-wrap {

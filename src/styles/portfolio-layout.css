@@ -1,0 +1,2008 @@
+:root[data-theme='cyber'] {
+  --container: 88rem;
+  --header-height: 2.5rem;
+}
+
+:root[data-theme='cyber'] .site-header {
+  height: var(--header-height);
+}
+
+:root[data-theme='cyber'] .brand::after {
+  content: none;
+}
+
+:root[data-theme='cyber'] .section {
+  padding-block: clamp(3rem, 6vw, 4.75rem);
+}
+
+:root[data-theme='cyber'] .section > .container {
+  display: grid;
+  grid-template-columns: minmax(9.5rem, 0.23fr) minmax(0, 0.77fr);
+  align-items: start;
+  align-content: start;
+  column-gap: clamp(0.75rem, 2vw, 1.75rem);
+}
+
+:root[data-theme='cyber'] .section-heading {
+  grid-column: 1;
+  margin: 0;
+  text-align: left;
+}
+
+:root[data-theme='cyber'] .section-heading h2 {
+  margin-top: 0.2rem;
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  line-height: 1.2;
+}
+
+:root[data-theme='cyber'] .section-heading p {
+  margin-top: 0.5rem;
+  font-size: clamp(0.72rem, 1vw, 0.85rem);
+  line-height: 1.5;
+}
+
+:root[data-theme='cyber'] .eyebrow {
+  font-size: 0.62rem;
+}
+
+:root[data-theme='cyber'] .hero {
+  min-height: calc(100svh - var(--header-height));
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+  background-color: #050d12;
+  background-image:
+    linear-gradient(90deg, rgba(5, 13, 18, 0.97), rgba(5, 13, 18, 0.25) 55%, rgba(5, 13, 18, 0.7)),
+    url('../assets/cyber-city.png');
+  background-repeat: no-repeat;
+  background-position:
+    center,
+    center bottom;
+  background-size: cover, contain;
+}
+
+@media (min-width: 720px) {
+  :root[data-theme='cyber'] .cyber-backdrop--hero > svg,
+  :root[data-theme='cyber'] .cyber-backdrop--hero > .cyber-grid {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root[data-theme='cyber'] {
+    font-size: 112.5%;
+  }
+}
+
+:root[data-theme='cyber'] .cyber-backdrop--hero {
+  opacity: 0.34;
+}
+
+:root[data-theme='cyber'] .cyber-backdrop--hero::after {
+  background: linear-gradient(180deg, rgba(5, 13, 18, 0.2), transparent 55%, rgba(5, 13, 18, 0.2));
+}
+
+:root[data-theme='cyber'] .hero-grid {
+  display: grid;
+  width: min(calc(100% - 2rem), var(--container));
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) minmax(10rem, 0.82fr);
+  gap: clamp(0.55rem, 1.5vw, 1.2rem);
+  align-items: center;
+}
+
+:root[data-theme='cyber'] .hero-copy {
+  display: flex;
+  grid-column: 1;
+  grid-row: 1;
+  gap: 0.35rem;
+  text-align: left;
+}
+
+:root[data-theme='cyber'] .hero-intro {
+  margin: 0;
+  font-size: 0.62rem;
+}
+
+:root[data-theme='cyber'] .hero h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3.1vw, 3rem);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+:root[data-theme='cyber'] .hero-role {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.15rem 0 0;
+  padding: 0.1rem 0.35rem;
+  font-size: clamp(0.63rem, 0.9vw, 0.75rem);
+}
+
+:root[data-theme='cyber'] .hero-lead {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  font-size: clamp(0.72rem, 1vw, 0.85rem);
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+:root[data-theme='cyber'] .hero-actions {
+  gap: 0.2rem;
+  margin-top: 0.2rem;
+}
+
+:root[data-theme='cyber'] .hero-actions .button {
+  height: 2.25rem;
+  min-height: 2.25rem;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.68rem;
+}
+
+:root[data-theme='cyber'] .hero-actions .text-link {
+  min-height: 2rem;
+  padding: 0.3rem;
+  font-size: 0.72rem;
+}
+
+:root[data-theme='cyber'] .hero-social-icons {
+  gap: 0.3rem;
+  margin-top: 0.2rem;
+}
+
+:root[data-theme='cyber'] .hero-social-icons a {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+:root[data-theme='cyber'] .hero-visual {
+  width: 100%;
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  margin: 0;
+}
+
+:root[data-theme='cyber'] .portrait-frame {
+  width: min(100%, 15rem);
+}
+
+:root[data-theme='cyber'] .hud-portrait:not(.hud-portrait--frame) .hud-portrait__photo {
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: none;
+}
+
+:root[data-theme='cyber'] .hud-portrait:not(.hud-portrait--frame) .hud-portrait__photo img {
+  object-position: center 12%;
+  mix-blend-mode: screen;
+}
+
+:root[data-theme='cyber'] .hero-info-panel {
+  width: 100%;
+  grid-column: 3;
+  grid-row: 1;
+  max-width: none;
+  font-size: 0.68rem;
+}
+
+:root[data-theme='cyber'] .info-panel-header {
+  padding: 0.45rem 0.55rem;
+  font-size: 0.62rem;
+}
+
+:root[data-theme='cyber'] .info-panel-list {
+  gap: 0.2rem;
+  padding: 0.35rem 0.45rem;
+  font-size: 0.62rem;
+}
+
+:root[data-theme='cyber'] .info-panel-list div {
+  grid-template-columns: 2rem minmax(0, 1fr);
+}
+
+:root[data-theme='cyber'] .info-panel-map {
+  padding: 0.4rem 0.55rem;
+}
+
+:root[data-theme='cyber'] .info-panel-map svg {
+  height: 1.4rem;
+}
+
+:root[data-theme='cyber'] .scroll-cue {
+  display: none;
+}
+
+:root[data-theme='cyber'] #about > .container {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+:root[data-theme='cyber'] #about .section-heading {
+  display: block;
+}
+
+:root[data-theme='cyber'] .about-layout {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(14rem, 0.62fr) minmax(0, 1.38fr);
+  grid-template-areas:
+    'heading heading'
+    'image content'
+    'company company';
+  column-gap: clamp(1.25rem, 4vw, 3.5rem);
+  row-gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+:root[data-theme='cyber'] .about-layout > .section-heading {
+  grid-area: heading;
+  justify-self: center;
+  max-width: 42rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+:root[data-theme='cyber'] .about-layout > .section-heading h2 {
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+}
+
+:root[data-theme='cyber'] .about-layout > .section-heading p {
+  max-width: 38rem;
+  margin-inline: auto;
+}
+
+:root[data-theme='cyber'] .about-image-wrap {
+  grid-area: image;
+  width: 100%;
+  max-width: 18rem;
+  justify-self: center;
+}
+
+:root[data-theme='cyber'] .about-image-wrap .hud-portrait {
+  width: 100%;
+}
+
+:root[data-theme='cyber'] .about-location {
+  right: -0.5rem;
+  bottom: 0.25rem;
+  padding: 0.3rem;
+  font-size: 0.55rem;
+}
+
+:root[data-theme='cyber'] .about-content {
+  grid-area: content;
+  text-align: left;
+}
+
+:root[data-theme='cyber'] .about-kicker {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--cyber-cyan);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+}
+
+:root[data-theme='cyber'] .about-content > h3 {
+  max-width: 42rem;
+  margin: 0;
+  color: var(--cyber-heading, #ecfaf6);
+  font-size: clamp(1.45rem, 2.8vw, 2.15rem);
+  line-height: 1.15;
+}
+
+:root[data-theme='cyber'] .about-content > p {
+  margin-top: 0.85rem;
+  font-size: clamp(0.84rem, 1.1vw, 0.98rem);
+  line-height: 1.65;
+}
+
+:root[data-theme='cyber'] .principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1.2vw, 0.9rem);
+  margin-top: clamp(1rem, 2vw, 1.5rem);
+}
+
+:root[data-theme='cyber'] .principles-grid article {
+  min-width: 0;
+  padding: clamp(0.75rem, 1.5vw, 1.1rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(8, 24, 32, 0.82);
+}
+
+:root[data-theme='cyber'] .principles-grid article svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--cyber-green);
+}
+
+:root[data-theme='cyber'] .principles-grid article h3 {
+  margin-top: 0.65rem;
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+
+:root[data-theme='cyber'] .principles-grid article p {
+  margin-top: 0.4rem;
+  color: var(--cyber-text-muted);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+:root[data-theme='cyber'] .about-company {
+  grid-area: company;
+  min-width: 0;
+}
+
+:root[data-theme='cyber'] .company-card {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.65rem;
+  border-radius: var(--radius-md);
+}
+
+:root[data-theme='cyber'] .company-logo {
+  aspect-ratio: 1.5;
+}
+
+:root[data-theme='cyber'] .company-badge,
+:root[data-theme='cyber'] .company-registration {
+  display: none;
+}
+
+:root[data-theme='cyber'] .company-content h3 {
+  margin-top: 0.2rem;
+  font-size: 0.78rem;
+}
+
+:root[data-theme='cyber'] .company-content > p {
+  display: -webkit-box;
+  margin-top: 0.3rem;
+  overflow: hidden;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+:root[data-theme='cyber'] .company-content .button {
+  min-height: 1.55rem;
+  margin-top: 0.35rem;
+  padding: 0.25rem 0.45rem;
+  font-size: 0.57rem;
+}
+
+:root[data-theme='cyber'] #experience > .container,
+:root[data-theme='cyber'] #projects > .container,
+:root[data-theme='cyber'] #skills > .container {
+  grid-template-columns: minmax(9rem, 0.25fr) minmax(0, 0.75fr);
+}
+
+:root[data-theme='cyber'] #education > .container {
+  grid-template-columns: minmax(8rem, 0.22fr) minmax(0, 0.36fr) minmax(0, 0.42fr);
+}
+
+:root[data-theme='cyber'] .timeline {
+  display: flex;
+  flex-direction: column;
+  grid-column: 2;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.65rem;
+  max-width: none;
+  margin: 0;
+}
+
+:root[data-theme='cyber'] .timeline::before {
+  top: 0.8rem;
+  bottom: 0.8rem;
+  left: 0.8rem;
+}
+
+:root[data-theme='cyber'] .timeline-item {
+  grid-template-columns: 1.8rem minmax(0, 1fr);
+  gap: 0.5rem;
+}
+
+:root[data-theme='cyber'] .timeline-marker {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+:root[data-theme='cyber'] .timeline-card {
+  padding: 0.55rem 0.7rem;
+  border-left: 1px solid var(--cyber-green);
+}
+
+:root[data-theme='cyber'] .timeline-header {
+  align-items: center;
+}
+
+:root[data-theme='cyber'] .timeline-header .status-badge {
+  padding: 0.15rem 0.3rem;
+  font-size: 0.52rem;
+}
+
+:root[data-theme='cyber'] .timeline-index {
+  display: none;
+}
+
+:root[data-theme='cyber'] .timeline-header h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+
+:root[data-theme='cyber'] .timeline-header p {
+  margin-top: 0.15rem;
+  font-size: 0.74rem;
+  line-height: 1.3;
+}
+
+:root[data-theme='cyber'] .timeline-card > p {
+  display: -webkit-box;
+  margin-top: 0.35rem;
+  overflow: hidden;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+:root[data-theme='cyber'] .timeline-card ul {
+  display: none;
+}
+
+:root[data-theme='cyber'] .timeline-card > .tag-list {
+  display: flex;
+  gap: 0.3rem;
+  margin-top: 0.35rem;
+}
+
+:root[data-theme='cyber'] .timeline-card > .tag-list span {
+  padding: 0.15rem 0.35rem;
+  font-size: 0.58rem;
+  line-height: 1.2;
+}
+
+:root[data-theme='cyber'] .experience-show-all {
+  grid-column: 2;
+  justify-self: start;
+  min-height: 1.55rem;
+  padding: 0.25rem 0.45rem;
+  font-size: 0.57rem;
+}
+
+:root[data-theme='cyber'] #experience .section-heading::after {
+  display: block;
+  width: min(100%, 10rem);
+  margin-top: 0.8rem;
+  aspect-ratio: 1;
+  background: url('../assets/cyber-globe.png') center bottom / contain no-repeat;
+  content: '';
+}
+
+:root[data-theme='cyber'] #projects .section-heading {
+  grid-row: 1;
+}
+
+:root[data-theme='cyber'] #projects .section-heading p {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+:root[data-theme='cyber'] .projects-showcase {
+  position: relative;
+  display: grid;
+  grid-column: 2;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.1rem;
+}
+
+:root[data-theme='cyber'] .projects-showcase > .primary-project {
+  grid-column: 1 / -1;
+}
+
+:root[data-theme='cyber'] .projects-showcase > .projects-grid {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+:root[data-theme='cyber'] .projects-show-all {
+  grid-column: 1 / -1;
+  justify-self: end;
+  min-height: 2rem;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.68rem;
+}
+
+:root[data-theme='cyber'] .project-card,
+:root[data-theme='cyber'] .primary-project {
+  min-width: 0;
+  margin-bottom: 0;
+  border-radius: var(--radius-sm);
+}
+
+:root[data-theme='cyber'] .window-bar {
+  gap: 0.2rem;
+  padding: 0.25rem 0.35rem;
+  font-size: 0.48rem;
+}
+
+:root[data-theme='cyber'] .window-bar i {
+  width: 0.35rem;
+  height: 0.35rem;
+}
+
+:root[data-theme='cyber'] .project-image,
+:root[data-theme='cyber'] .primary-project-preview {
+  aspect-ratio: 16 / 11;
+}
+
+:root[data-theme='cyber'] .project-image img,
+:root[data-theme='cyber'] .primary-project-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+:root[data-theme='cyber'] .project-badges,
+:root[data-theme='cyber'] .primary-project-preview > span,
+:root[data-theme='cyber'] .primary-project-status,
+:root[data-theme='cyber'] .primary-project-description,
+:root[data-theme='cyber'] .primary-project-flow,
+:root[data-theme='cyber'] .primary-project-pillars,
+:root[data-theme='cyber'] .primary-project-footer .tag-list,
+:root[data-theme='cyber'] .project-categories {
+  display: none;
+}
+
+:root[data-theme='cyber'] .primary-project-content,
+:root[data-theme='cyber'] .project-body {
+  padding: 0.65rem;
+}
+
+:root[data-theme='cyber'] .primary-project-heading {
+  display: block;
+}
+
+:root[data-theme='cyber'] .primary-project-heading .eyebrow {
+  display: none;
+}
+
+:root[data-theme='cyber'] .primary-project-heading h3,
+:root[data-theme='cyber'] .project-body h3 {
+  margin-top: 0;
+  font-size: 0.9rem;
+}
+
+:root[data-theme='cyber'] .primary-project-lead,
+:root[data-theme='cyber'] .project-body > p {
+  display: -webkit-box;
+  min-height: 0;
+  margin: 0.2rem 0 0;
+  overflow: hidden;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+:root[data-theme='cyber'] .primary-project-footer,
+:root[data-theme='cyber'] .project-actions {
+  margin-top: 0.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--color-border);
+}
+
+:root[data-theme='cyber'] .primary-project-footer .button,
+:root[data-theme='cyber'] .project-actions .button {
+  min-height: 2rem;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.7rem;
+}
+
+:root[data-theme='cyber'] .project-actions > a,
+:root[data-theme='cyber'] .project-actions .unavailable {
+  display: none;
+}
+
+@media (min-width: 720px) and (max-width: 1099px) {
+  :root[data-theme='cyber'] .projects-showcase > .primary-project {
+    border-color: rgba(73, 255, 145, 0.52);
+    background:
+      linear-gradient(120deg, rgba(73, 255, 145, 0.065), transparent 48%), rgba(8, 24, 32, 0.96);
+    box-shadow: 0 0 2rem rgba(73, 255, 145, 0.08);
+  }
+
+  :root[data-theme='cyber'] .primary-project-content {
+    padding: 0.9rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-heading .eyebrow {
+    display: inline-flex;
+    margin-bottom: 0.35rem;
+    color: var(--cyber-green);
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  :root[data-theme='cyber'] .primary-project-heading h3 {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-status {
+    display: inline-flex;
+    margin-top: 0.45rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  :root[data-theme='cyber'] .projects-showcase > .primary-project {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    overflow: hidden;
+    border: 1px solid rgba(73, 255, 145, 0.52);
+    border-radius: var(--radius-md);
+    background:
+      linear-gradient(120deg, rgba(73, 255, 145, 0.065), transparent 48%), rgba(8, 24, 32, 0.96);
+    box-shadow:
+      0 0 2rem rgba(73, 255, 145, 0.08),
+      inset 0 0 1.5rem rgba(40, 217, 198, 0.035);
+  }
+
+  :root[data-theme='cyber'] .projects-showcase > .primary-project > .window-bar {
+    grid-column: 1 / -1;
+  }
+
+  :root[data-theme='cyber'] .primary-project-preview {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    height: 100%;
+    overflow: hidden;
+    aspect-ratio: auto;
+    background: rgba(5, 13, 18, 0.7);
+  }
+
+  :root[data-theme='cyber'] .primary-project-preview img {
+    object-fit: cover;
+  }
+
+  :root[data-theme='cyber'] .primary-project-content {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.55rem;
+    min-width: 0;
+    padding: clamp(0.9rem, 1.8vw, 1.5rem);
+  }
+
+  :root[data-theme='cyber'] .primary-project-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-heading .eyebrow {
+    display: inline-flex;
+    margin-bottom: 0.45rem;
+    color: var(--cyber-green);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  :root[data-theme='cyber'] .primary-project-heading h3 {
+    margin: 0;
+    font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+    line-height: 1.15;
+  }
+
+  :root[data-theme='cyber'] .primary-project-status {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.55rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    color: var(--cyber-text-muted);
+    font-size: 0.58rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-status svg {
+    width: 0.8rem;
+    height: 0.8rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-lead {
+    display: -webkit-box;
+    margin: 0;
+    overflow: hidden;
+    font-size: 0.86rem;
+    line-height: 1.45;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  :root[data-theme='cyber'] .primary-project-description {
+    display: none;
+  }
+
+  :root[data-theme='cyber'] .primary-project-flow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  :root[data-theme='cyber'] .primary-project-flow li {
+    display: grid;
+    gap: 0.25rem;
+    align-content: start;
+    padding: 0.35rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    color: var(--cyber-text);
+    font-size: 0.55rem;
+    line-height: 1.25;
+  }
+
+  :root[data-theme='cyber'] .primary-project-flow li:not(:last-child)::after {
+    display: none;
+  }
+
+  :root[data-theme='cyber'] .primary-project-flow li > span {
+    color: var(--cyber-green);
+    font-family: var(--font-mono);
+    font-size: 0.5rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-pillars {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem 0.65rem;
+    margin-top: 0;
+  }
+
+  :root[data-theme='cyber'] .primary-project-pillars > span {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.35rem;
+    color: var(--cyber-text-muted);
+    font-size: 0.55rem;
+    line-height: 1.25;
+  }
+
+  :root[data-theme='cyber'] .primary-project-pillars svg {
+    width: 0.7rem;
+    height: 0.7rem;
+    flex: 0 0 auto;
+    color: var(--cyber-green);
+  }
+
+  :root[data-theme='cyber'] .primary-project-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    margin-top: 0.2rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  :root[data-theme='cyber'] .primary-project-footer .tag-list {
+    display: flex;
+    flex: 1 1 12rem;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-footer .tag-list span {
+    padding: 0.12rem 0.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    color: var(--cyber-text-muted);
+    font-size: 0.52rem;
+  }
+
+  :root[data-theme='cyber'] .primary-project-footer .button {
+    flex: 0 0 auto;
+    min-height: 2.35rem;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.76rem;
+  }
+}
+
+:root[data-theme='cyber'] .project-body > .tag-list {
+  max-height: 1.1rem;
+  flex-wrap: nowrap;
+  gap: 0.2rem;
+  overflow: hidden;
+}
+
+:root[data-theme='cyber'] .project-body > .tag-list span {
+  flex: 0 0 auto;
+  padding: 0.12rem 0.3rem;
+  font-size: 0.55rem;
+}
+
+:root[data-theme='cyber'] .contact-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  column-gap: 0.45rem;
+}
+
+:root[data-theme='cyber'] .contact-panel > .eyebrow,
+:root[data-theme='cyber'] .contact-panel > h3,
+:root[data-theme='cyber'] .contact-panel > p,
+:root[data-theme='cyber'] .contact-panel > .contact-location {
+  grid-column: 1;
+}
+
+:root[data-theme='cyber'] .contact-channels {
+  grid-column: 2;
+  grid-row: 1 / span 5;
+  align-content: center;
+  margin-top: 0;
+}
+
+:root[data-theme='cyber'] #skills .filter-row {
+  display: none;
+}
+
+:root[data-theme='cyber'] .skills-grid {
+  grid-column: 2;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.3rem;
+  margin: 0;
+}
+
+:root[data-theme='cyber'] .skill-card {
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.35rem;
+}
+
+:root[data-theme='cyber'] .skill-icon {
+  width: 1.6rem;
+  height: 1.6rem;
+  flex-basis: 1.6rem;
+  border: 0;
+  background: transparent;
+}
+
+:root[data-theme='cyber'] .skill-icon svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+:root[data-theme='cyber'] .skill-card h3 {
+  font-size: 0.66rem;
+}
+
+:root[data-theme='cyber'] .skill-card p,
+:root[data-theme='cyber'] .skill-tooltip {
+  display: none;
+}
+
+:root[data-theme='cyber'] .skills-show-all {
+  grid-column: 2;
+  justify-self: start;
+  min-height: 1.4rem;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.52rem;
+}
+
+@media (min-width: 720px) {
+  :root[data-theme='cyber'] .skills-show-all {
+    margin-top: 0.75rem;
+  }
+}
+
+:root[data-theme='cyber'] .skill-card:nth-child(1) .skill-icon,
+:root[data-theme='cyber'] .skill-card:nth-child(2) .skill-icon {
+  color: #43d5f3;
+}
+
+:root[data-theme='cyber'] .skill-card:nth-child(3) .skill-icon,
+:root[data-theme='cyber'] .skill-card:nth-child(4) .skill-icon {
+  color: #f06529;
+}
+
+:root[data-theme='cyber'] .skill-card:nth-child(5) .skill-icon,
+:root[data-theme='cyber'] .skill-card:nth-child(6) .skill-icon {
+  color: #3b82f6;
+}
+
+:root[data-theme='cyber'] #education {
+  background-image:
+    linear-gradient(90deg, #050d12 0%, rgba(5, 13, 18, 0.75) 45%, rgba(5, 13, 18, 0.2)),
+    url('../assets/cyber-city.png');
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size:
+    auto,
+    min(55vw, 34rem) auto;
+}
+
+@media (min-width: 720px) {
+  :root[data-theme='cyber'] #education {
+    background-size:
+      auto,
+      min(68vw, 42rem) auto;
+  }
+
+  :root[data-theme='cyber'] .cyber-backdrop--skyline > svg,
+  :root[data-theme='cyber'] .cyber-backdrop--skyline > .cyber-grid {
+    display: none;
+  }
+}
+
+:root[data-theme='cyber'] .education-grid {
+  grid-column: 2;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.3rem;
+  margin: 0;
+}
+
+:root[data-theme='cyber'] .education-card {
+  min-height: 7rem;
+  padding: 0.7rem;
+}
+
+:root[data-theme='cyber'] .education-icon {
+  width: 1.7rem;
+  height: 1.7rem;
+  margin-bottom: 0.4rem;
+}
+
+:root[data-theme='cyber'] .education-card .status-badge {
+  top: 0.25rem;
+  right: 0.25rem;
+  padding: 0.1rem 0.2rem;
+  font-size: 0.45rem;
+}
+
+:root[data-theme='cyber'] .education-card h3 {
+  font-size: 0.7rem;
+}
+
+:root[data-theme='cyber'] .education-card > p,
+:root[data-theme='cyber'] .education-card > span:last-child {
+  margin-top: 0.25rem;
+  font-size: 0.62rem;
+}
+
+:root[data-theme='cyber'] .certifications-block {
+  display: contents;
+}
+
+:root[data-theme='cyber'] .certifications-block > div:first-child {
+  display: none;
+}
+
+:root[data-theme='cyber'] .certification-list {
+  grid-column: 3;
+  grid-row: 1;
+  gap: 0;
+}
+
+:root[data-theme='cyber'] .certification-list article {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.4rem;
+  padding: 0.45rem 0;
+}
+
+:root[data-theme='cyber'] .certification-list article > svg {
+  width: 0.85rem;
+}
+
+:root[data-theme='cyber'] .certification-list h4 {
+  font-size: 0.62rem;
+}
+
+:root[data-theme='cyber'] .certification-list p,
+:root[data-theme='cyber'] .certification-list article > span {
+  font-size: 0.55rem;
+}
+
+:root[data-theme='cyber'] #contact > .container {
+  grid-template-columns: minmax(8rem, 0.22fr) minmax(0, 0.36fr) minmax(0, 0.42fr);
+}
+
+:root[data-theme='cyber'] #contact .contact-grid {
+  display: contents;
+}
+
+:root[data-theme='cyber'] .contact-panel {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 0.55rem;
+}
+
+:root[data-theme='cyber'] .contact-panel h3 {
+  font-size: 0.95rem;
+}
+
+:root[data-theme='cyber'] .contact-panel > p,
+:root[data-theme='cyber'] .contact-location {
+  margin-top: 0.25rem;
+  font-size: 0.68rem;
+}
+
+:root[data-theme='cyber'] .contact-channels {
+  gap: 0.2rem;
+  margin-top: 0.25rem;
+}
+
+:root[data-theme='cyber'] .contact-channels a {
+  gap: 0.25rem;
+  padding: 0.25rem;
+}
+
+:root[data-theme='cyber'] .contact-channels a > span:nth-child(2) small,
+:root[data-theme='cyber'] .contact-channels a > svg {
+  display: none;
+}
+
+:root[data-theme='cyber'] .contact-channels a > span:nth-child(2) strong {
+  font-size: 0.65rem;
+}
+
+:root[data-theme='cyber'] .contact-form {
+  grid-column: 3;
+  grid-row: 1;
+  padding: 0.55rem;
+}
+
+:root[data-theme='cyber'] .contact-form label,
+:root[data-theme='cyber'] .field-meta {
+  display: none;
+}
+
+:root[data-theme='cyber'] .contact-form input,
+:root[data-theme='cyber'] .contact-form textarea {
+  min-height: 2rem;
+  padding: 0.4rem 0.55rem;
+  font-size: 0.68rem;
+}
+
+:root[data-theme='cyber'] .contact-form textarea {
+  min-height: 5rem;
+  height: 5rem;
+  resize: none;
+}
+
+:root[data-theme='cyber'] .contact-form .field {
+  gap: 0.15rem;
+  margin-top: 0.25rem;
+}
+
+:root[data-theme='cyber'] .contact-form .form-footer {
+  gap: 0.3rem;
+  margin-top: 0.3rem;
+}
+
+:root[data-theme='cyber'] .contact-form .form-footer .button {
+  min-height: 2rem;
+  padding: 0.35rem 0.6rem;
+  font-size: 0.68rem;
+}
+
+:root[data-theme='cyber'] .contact-form .form-status {
+  font-size: 0.48rem;
+}
+
+:root[data-theme='cyber'] .site-footer {
+  padding: 0;
+}
+
+:root[data-theme='cyber'] .footer-grid {
+  display: none;
+}
+
+:root[data-theme='cyber'] .footer-bottom {
+  min-height: 1.8rem;
+  justify-content: space-between;
+  gap: 0.4rem;
+  font-size: 0.55rem;
+}
+
+:root[data-theme='cyber'] .music-player {
+  display: grid;
+  width: min(20rem, calc(100vw - 1rem));
+  grid-template-columns: 2rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.35rem;
+  right: 0.5rem;
+  bottom: 0.4rem;
+  left: auto;
+  max-width: none;
+  padding: 0.25rem 0.4rem;
+  transform: translateX(0);
+  transition: transform 220ms ease;
+  font-size: 0.55rem;
+}
+
+:root[data-theme='cyber'] .music-player-content {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  opacity: 1;
+  transition: opacity 160ms ease;
+}
+
+:root[data-theme='cyber'] .music-player-toggle {
+  display: inline-flex;
+  width: 2rem;
+  min-width: 2rem;
+  height: 2.2rem;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: rgba(5, 13, 18, 0.9);
+  color: var(--cyber-green);
+  cursor: pointer;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+:root[data-theme='cyber'] .music-player-content {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+:root[data-theme='cyber'] .music-player-toggle:hover {
+  border-color: var(--cyber-green);
+  box-shadow: 0 0 0.8rem rgba(73, 255, 145, 0.2);
+}
+
+:root[data-theme='cyber'] .music-player-toggle svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+
+:root[data-theme='cyber'] .music-player.is-collapsed {
+  transform: translateX(calc(100% - 2.9rem));
+}
+
+:root[data-theme='cyber'] .music-player.is-collapsed .music-player-content {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme='cyber'] .music-player,
+  :root[data-theme='cyber'] .music-player-content {
+    transition: none;
+  }
+}
+
+@media (min-width: 720px) {
+  :root[data-theme='cyber'] .header-inner {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 0.45rem;
+  }
+
+  :root[data-theme='cyber'] .brand {
+    font-size: clamp(0.62rem, 0.85vw, 0.75rem);
+  }
+
+  :root[data-theme='cyber'] .nav-panel {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  :root[data-theme='cyber'] .nav-list {
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    gap: clamp(0.2rem, 0.7vw, 0.55rem);
+  }
+
+  :root[data-theme='cyber'] .nav-list a {
+    padding: 0.3rem 0.08rem;
+    font-size: clamp(0.5rem, 0.72vw, 0.62rem);
+    white-space: nowrap;
+  }
+
+  :root[data-theme='cyber'] .header-actions {
+    gap: 0.15rem;
+  }
+
+  :root[data-theme='cyber'] .header-actions .icon-button {
+    width: 1.65rem;
+    height: 1.65rem;
+  }
+
+  :root[data-theme='cyber'] .header-actions .icon-button svg {
+    width: 0.85rem;
+    height: 0.85rem;
+  }
+
+  :root[data-theme='cyber'] .menu-toggle,
+  :root[data-theme='cyber'] .nav-backdrop {
+    display: none;
+  }
+}
+
+@media (min-width: 720px) and (max-width: 899px) {
+  :root[data-theme='cyber'] #about > .container,
+  :root[data-theme='cyber'] #experience > .container,
+  :root[data-theme='cyber'] #projects > .container,
+  :root[data-theme='cyber'] #skills > .container,
+  :root[data-theme='cyber'] #education > .container,
+  :root[data-theme='cyber'] #contact > .container {
+    display: grid;
+  }
+
+  :root[data-theme='cyber'] #about .section-heading,
+  :root[data-theme='cyber'] #experience .section-heading,
+  :root[data-theme='cyber'] #skills .section-heading,
+  :root[data-theme='cyber'] #education .section-heading,
+  :root[data-theme='cyber'] #contact .section-heading {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 719px) {
+  :root[data-theme='cyber'] .section {
+    padding-block: clamp(2.5rem, 9vw, 3.75rem);
+  }
+
+  :root[data-theme='cyber'] .section-heading h2 {
+    font-size: clamp(1.45rem, 6vw, 1.8rem);
+  }
+
+  :root[data-theme='cyber'] .section-heading p {
+    font-size: 0.9rem;
+  }
+
+  :root[data-theme='cyber'] .hero {
+    min-height: calc(100svh - var(--header-height));
+    padding-block: 2rem;
+    background-image:
+      linear-gradient(180deg, rgba(5, 13, 18, 0.7), rgba(5, 13, 18, 0.2) 55%, rgba(5, 13, 18, 0.7)),
+      url('../assets/cyber-city.png');
+    background-position:
+      center,
+      center bottom;
+  }
+
+  :root[data-theme='cyber'] .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :root[data-theme='cyber'] .hero h1 {
+    font-size: clamp(2.2rem, 11vw, 3.4rem);
+    white-space: normal;
+  }
+
+  :root[data-theme='cyber'] .hero-visual {
+    width: min(70vw, 15rem);
+    margin: 0;
+    justify-self: center;
+  }
+
+  :root[data-theme='cyber'] .hero-info-panel {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  :root[data-theme='cyber'] .hero-visual {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  :root[data-theme='cyber'] .section > .container,
+  :root[data-theme='cyber'] #about > .container,
+  :root[data-theme='cyber'] #experience > .container,
+  :root[data-theme='cyber'] #projects > .container,
+  :root[data-theme='cyber'] #skills > .container,
+  :root[data-theme='cyber'] #education > .container,
+  :root[data-theme='cyber'] #contact > .container {
+    display: block;
+  }
+
+  :root[data-theme='cyber'] .section-heading {
+    margin-bottom: 0.8rem;
+  }
+
+  :root[data-theme='cyber'] .about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: none;
+  }
+
+  :root[data-theme='cyber'] .about-image-wrap,
+  :root[data-theme='cyber'] #about .about-layout > .section-heading,
+  :root[data-theme='cyber'] .about-content,
+  :root[data-theme='cyber'] .about-company {
+    grid-area: auto;
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  :root[data-theme='cyber'] .about-image-wrap {
+    max-width: 12rem;
+    margin-inline: auto;
+  }
+
+  :root[data-theme='cyber'] .about-content > p {
+    font-size: 0.88rem;
+  }
+
+  :root[data-theme='cyber'] .company-content > p {
+    font-size: 0.78rem;
+  }
+
+  :root[data-theme='cyber'] .company-card {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  }
+
+  :root[data-theme='cyber'] .principles-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :root[data-theme='cyber'] .timeline,
+  :root[data-theme='cyber'] .skills-grid,
+  :root[data-theme='cyber'] .education-grid,
+  :root[data-theme='cyber'] .certification-list,
+  :root[data-theme='cyber'] .contact-panel,
+  :root[data-theme='cyber'] .contact-form {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  :root[data-theme='cyber'] #experience .section-heading::after {
+    display: none;
+  }
+
+  :root[data-theme='cyber'] .projects-showcase {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  :root[data-theme='cyber'] .projects-showcase > .primary-project {
+    grid-column: 1 / -1;
+  }
+
+  :root[data-theme='cyber'] .projects-showcase > .projects-grid {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :root[data-theme='cyber'] .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  :root[data-theme='cyber'] .skill-card {
+    min-height: 3.8rem;
+    justify-content: flex-start;
+    gap: 0.6rem;
+    padding: 0.65rem 0.75rem;
+  }
+
+  :root[data-theme='cyber'] .skill-icon {
+    width: 1.8rem;
+    height: 1.8rem;
+    flex-basis: 1.8rem;
+  }
+
+  :root[data-theme='cyber'] .skill-icon svg {
+    width: 1.35rem;
+    height: 1.35rem;
+  }
+
+  :root[data-theme='cyber'] .skill-card h3 {
+    font-size: 0.78rem;
+  }
+
+  :root[data-theme='cyber'] .skills-show-all {
+    min-height: 2rem;
+    margin-top: 0.65rem;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.68rem;
+  }
+
+  :root[data-theme='cyber'] #education .education-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+
+  :root[data-theme='cyber'] .education-card {
+    min-height: 0;
+    padding: 1rem;
+  }
+
+  :root[data-theme='cyber'] .education-card h3 {
+    font-size: 0.9rem;
+  }
+
+  :root[data-theme='cyber'] .education-card > p,
+  :root[data-theme='cyber'] .education-card > span:last-child {
+    font-size: 0.78rem;
+  }
+
+  :root[data-theme='cyber'] .certification-list h4 {
+    font-size: 0.78rem;
+  }
+
+  :root[data-theme='cyber'] .certification-list p,
+  :root[data-theme='cyber'] .certification-list article > span {
+    font-size: 0.68rem;
+  }
+
+  :root[data-theme='cyber'] .certifications-block {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 0.8rem;
+  }
+
+  :root[data-theme='cyber'] .certifications-block > div:first-child {
+    display: block;
+  }
+
+  :root[data-theme='cyber'] .contact-grid {
+    display: grid;
+  }
+
+  :root[data-theme='cyber'] .contact-panel,
+  :root[data-theme='cyber'] .contact-form {
+    padding: 1rem;
+  }
+
+  :root[data-theme='cyber'] .contact-panel > p,
+  :root[data-theme='cyber'] .contact-location {
+    font-size: 0.78rem;
+  }
+
+  :root[data-theme='cyber'] .contact-channels a > span:nth-child(2) strong {
+    font-size: 0.75rem;
+  }
+
+  :root[data-theme='cyber'] .contact-form input,
+  :root[data-theme='cyber'] .contact-form textarea {
+    min-height: 2.5rem;
+    font-size: 0.82rem;
+  }
+
+  :root[data-theme='cyber'] .contact-form textarea {
+    min-height: 7rem;
+    height: 7rem;
+  }
+
+  :root[data-theme='cyber'] .contact-form .form-footer .button {
+    min-height: 2.4rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (min-width: 720px) {
+  :root[data-theme='cyber'] .about-company .company-card {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3.5rem);
+    min-height: 18rem;
+    padding: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  :root[data-theme='cyber'] .about-company .company-identity {
+    justify-items: center;
+    gap: 1.25rem;
+  }
+
+  :root[data-theme='cyber'] .about-company .company-logo {
+    width: 100%;
+    max-width: 24rem;
+    aspect-ratio: 3 / 1;
+    background: #fff;
+  }
+
+  :root[data-theme='cyber'] .about-company .company-logo img {
+    object-fit: cover;
+  }
+
+  :root[data-theme='cyber'] .about-company .company-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.45rem 0.75rem;
+    font-size: 0.72rem;
+  }
+
+  :root[data-theme='cyber'] .about-company .company-content h3 {
+    margin-top: 0.45rem;
+    font-size: clamp(1.35rem, 2.2vw, 1.9rem);
+    line-height: 1.2;
+  }
+
+  :root[data-theme='cyber'] .about-company .company-content > p {
+    display: block;
+    margin-top: 0.75rem;
+    overflow: visible;
+    font-size: clamp(0.82rem, 1vw, 0.95rem);
+    line-height: 1.6;
+    -webkit-line-clamp: unset;
+  }
+
+  :root[data-theme='cyber'] .about-company .company-registration {
+    display: flex;
+    gap: 0.45rem;
+    font-size: 0.82rem;
+  }
+
+  :root[data-theme='cyber'] .about-company .company-content .button {
+    display: inline-flex;
+    width: fit-content;
+    min-height: 2.5rem;
+    margin-top: 1.1rem;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (min-width: 720px) {
+  :root[data-theme='cyber'] #skills > .container {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0;
+  }
+
+  :root[data-theme='cyber'] #skills .section-heading {
+    grid-column: 1;
+    justify-self: center;
+    max-width: 42rem;
+    text-align: center;
+  }
+
+  :root[data-theme='cyber'] #skills .section-heading p {
+    max-width: 38rem;
+    margin-inline: auto;
+  }
+
+  :root[data-theme='cyber'] #skills .filter-row {
+    display: flex;
+    grid-column: 1;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.5rem 0 1.25rem;
+  }
+
+  :root[data-theme='cyber'] #skills .filter-row button {
+    min-height: 2.25rem;
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: rgba(8, 24, 32, 0.82);
+    color: var(--cyber-text-muted);
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    transition:
+      border-color 180ms ease,
+      background-color 180ms ease,
+      color 180ms ease,
+      box-shadow 180ms ease;
+  }
+
+  :root[data-theme='cyber'] #skills .filter-row button:hover,
+  :root[data-theme='cyber'] #skills .filter-row button.is-active {
+    border-color: var(--cyber-green);
+    background: rgba(73, 255, 145, 0.12);
+    color: var(--cyber-green);
+    box-shadow: 0 0 0.75rem rgba(73, 255, 145, 0.12);
+  }
+
+  :root[data-theme='cyber'] #skills .skills-grid {
+    grid-column: 1;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.6rem;
+  }
+
+  :root[data-theme='cyber'] #skills .skill-card {
+    min-height: 4rem;
+    justify-content: flex-start;
+    gap: 0.7rem;
+    padding: 0.65rem;
+    text-align: left;
+  }
+
+  :root[data-theme='cyber'] #skills .skill-icon {
+    width: 2.1rem;
+    height: 2.1rem;
+    flex: 0 0 2.1rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--cyber-green);
+  }
+
+  :root[data-theme='cyber'] #skills .skill-icon svg {
+    width: 1.15rem;
+    height: 1.15rem;
+  }
+
+  :root[data-theme='cyber'] #skills .skill-card > div:nth-child(2) {
+    min-width: 0;
+  }
+
+  :root[data-theme='cyber'] #skills .skill-card h3 {
+    overflow-wrap: anywhere;
+    font-size: 0.78rem;
+    line-height: 1.3;
+  }
+
+  :root[data-theme='cyber'] #skills .skill-card p {
+    display: block;
+    margin-top: 0.15rem;
+    color: var(--cyber-text-muted);
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    line-height: 1.25;
+  }
+
+  :root[data-theme='cyber'] #skills .skill-tooltip {
+    display: none;
+  }
+
+  :root[data-theme='cyber'] #skills .skills-show-all {
+    grid-column: 1;
+    justify-self: center;
+    min-height: 2.25rem;
+    margin-top: 1rem;
+    padding: 0.45rem 0.85rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (min-width: 720px) and (max-width: 1099px) {
+  :root[data-theme='cyber'] #skills .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (min-width: 720px) {
+  :root[data-theme='cyber'] .hero::before {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    bottom: 0;
+    left: -1px;
+    display: block;
+    width: 2px;
+    background: linear-gradient(
+      180deg,
+      transparent,
+      rgba(73, 255, 145, 0.35) 30%,
+      rgba(73, 255, 145, 0.8) 50%,
+      rgba(40, 217, 198, 0.4) 70%,
+      transparent
+    );
+    content: '';
+    opacity: 0.55;
+    pointer-events: none;
+    box-shadow: 0 0 0.8rem rgba(73, 255, 145, 0.45);
+    animation: cyber-scan 12s linear infinite;
+  }
+
+  :root[data-theme='cyber'] .hero-copy {
+    animation: cyber-boot-in 850ms both;
+  }
+
+  :root[data-theme='cyber'] .hero-visual {
+    animation:
+      cyber-boot-in 950ms 120ms both,
+      cyber-hud-pulse 3.5s 1.1s ease-in-out infinite;
+  }
+
+  :root[data-theme='cyber'] .hero-visual .portrait-frame {
+    animation: cyber-hud-float 5s 1.1s ease-in-out infinite;
+  }
+
+  :root[data-theme='cyber'] .hero-visual .hud-ring--dash {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: cyber-ring-rotate 32s linear infinite;
+  }
+
+  :root[data-theme='cyber'] .hero-info-panel {
+    animation: cyber-boot-in 850ms 260ms both;
+  }
+
+  :root[data-theme='cyber'] .timeline::before {
+    background-size: 100% 200%;
+    animation: cyber-data-flow 3.5s linear infinite;
+  }
+
+  :root[data-theme='cyber'] .timeline-item {
+    animation: cyber-card-in 600ms backwards;
+  }
+
+  :root[data-theme='cyber'] .timeline-item:nth-child(2) {
+    animation-delay: 80ms;
+  }
+
+  :root[data-theme='cyber'] .timeline-item:nth-child(3) {
+    animation-delay: 160ms;
+  }
+
+  :root[data-theme='cyber'] .timeline-item:nth-child(4) {
+    animation-delay: 240ms;
+  }
+
+  :root[data-theme='cyber'] .projects-showcase > .primary-project,
+  :root[data-theme='cyber'] .projects-showcase > .projects-grid > .project-card {
+    animation: cyber-card-in 600ms backwards;
+  }
+
+  :root[data-theme='cyber'] .projects-showcase > .projects-grid > .project-card:nth-of-type(2) {
+    animation-delay: 80ms;
+  }
+
+  :root[data-theme='cyber'] .projects-showcase > .projects-grid > .project-card:nth-of-type(3) {
+    animation-delay: 160ms;
+  }
+
+  :root[data-theme='cyber'] .projects-showcase > .projects-grid > .project-card:nth-of-type(4) {
+    animation-delay: 240ms;
+  }
+
+  :root[data-theme='cyber'] .skills-grid .skill-card:nth-child(-n + 15) {
+    animation: cyber-card-in 450ms backwards;
+  }
+
+  :root[data-theme='cyber'] .skills-grid .skill-card:nth-child(2) {
+    animation-delay: 35ms;
+  }
+
+  :root[data-theme='cyber'] .skills-grid .skill-card:nth-child(3) {
+    animation-delay: 70ms;
+  }
+
+  :root[data-theme='cyber'] .skills-grid .skill-card:nth-child(4) {
+    animation-delay: 105ms;
+  }
+
+  :root[data-theme='cyber'] .skills-grid .skill-card:nth-child(5) {
+    animation-delay: 140ms;
+  }
+
+  :root[data-theme='cyber'] #education .education-card,
+  :root[data-theme='cyber'] .certification-list article {
+    animation: cyber-card-in 600ms backwards;
+  }
+
+  :root[data-theme='cyber'] #education .education-card:nth-child(2),
+  :root[data-theme='cyber'] .certification-list article:nth-child(2) {
+    animation-delay: 100ms;
+  }
+
+  :root[data-theme='cyber'] #education .education-card:nth-child(3),
+  :root[data-theme='cyber'] .certification-list article:nth-child(3) {
+    animation-delay: 200ms;
+  }
+
+  :root[data-theme='cyber'] #education .education-card:nth-child(4),
+  :root[data-theme='cyber'] .certification-list article:nth-child(4) {
+    animation-delay: 300ms;
+  }
+
+  :root[data-theme='cyber'] .hero-intro::after {
+    color: var(--cyber-green);
+    content: '_';
+    animation: cyber-cursor 1s steps(2, start) infinite;
+  }
+
+  :root[data-theme='cyber'] .header-status i,
+  :root[data-theme='cyber'] .status-dot {
+    animation: cyber-status-pulse 2s ease-in-out infinite;
+  }
+
+  :root[data-theme='cyber'] #experience .section-heading::after {
+    animation: cyber-globe-float 5s ease-in-out infinite;
+  }
+
+  :root[data-theme='cyber'] .hero-actions .button--primary {
+    animation: cyber-button-pulse 3s ease-in-out infinite;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    :root[data-theme='cyber'] .timeline-card,
+    :root[data-theme='cyber'] .project-card,
+    :root[data-theme='cyber'] .primary-project,
+    :root[data-theme='cyber'] .skill-card,
+    :root[data-theme='cyber'] .education-card,
+    :root[data-theme='cyber'] .certification-list article {
+      transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        transform 180ms ease,
+        background-color 180ms ease;
+    }
+
+    :root[data-theme='cyber'] .timeline-card:hover,
+    :root[data-theme='cyber'] .project-card:hover,
+    :root[data-theme='cyber'] .primary-project:hover,
+    :root[data-theme='cyber'] .skill-card:hover,
+    :root[data-theme='cyber'] .education-card:hover,
+    :root[data-theme='cyber'] .certification-list article:hover {
+      border-color: var(--cyber-green);
+      box-shadow:
+        0 0 1.25rem rgba(73, 255, 145, 0.2),
+        inset 0 0 1rem rgba(40, 217, 198, 0.035);
+      transform: translateY(-4px);
+    }
+
+    :root[data-theme='cyber'] .hero-actions .button--primary:hover:not(:disabled) {
+      animation-play-state: paused;
+      box-shadow: 0 0 1.5rem rgba(73, 255, 145, 0.55);
+      transform: translateY(-2px);
+    }
+
+    :root[data-theme='cyber'] .hero-social-icons a {
+      transition:
+        color 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        transform 180ms ease;
+    }
+
+    :root[data-theme='cyber'] .hero-social-icons a:hover {
+      transform: translateY(-3px) rotate(-4deg);
+    }
+  }
+
+  @keyframes cyber-scan {
+    0% {
+      opacity: 0;
+      left: -1px;
+    }
+
+    8%,
+    92% {
+      opacity: 0.55;
+    }
+
+    100% {
+      left: calc(100% - 1px);
+      opacity: 0;
+    }
+  }
+
+  @keyframes cyber-boot-in {
+    from {
+      opacity: 0;
+      filter: blur(5px);
+      transform: translateY(1rem) scale(0.985);
+    }
+
+    to {
+      opacity: 1;
+      filter: blur(0);
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes cyber-hud-pulse {
+    0%,
+    100% {
+      filter: drop-shadow(0 0 0 rgba(73, 255, 145, 0));
+    }
+
+    50% {
+      filter: drop-shadow(0 0 1rem rgba(73, 255, 145, 0.38));
+    }
+  }
+
+  @keyframes cyber-hud-float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-0.4rem);
+    }
+  }
+
+  @keyframes cyber-ring-rotate {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes cyber-data-flow {
+    to {
+      background-position: 0 200%;
+    }
+  }
+
+  @keyframes cyber-card-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.6rem) scale(0.99);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes cyber-globe-float {
+    0%,
+    100% {
+      transform: translateY(0) scale(1);
+      filter: drop-shadow(0 0 0 rgba(40, 217, 198, 0));
+    }
+
+    50% {
+      transform: translateY(-0.35rem) scale(1.025);
+      filter: drop-shadow(0 0 0.8rem rgba(40, 217, 198, 0.35));
+    }
+  }
+
+  @keyframes cyber-button-pulse {
+    0%,
+    100% {
+      box-shadow: 0 0 0.75rem rgba(73, 255, 145, 0.28);
+    }
+
+    50% {
+      box-shadow: 0 0 1.25rem rgba(73, 255, 145, 0.5);
+    }
+  }
+
+  @keyframes cyber-cursor {
+    to {
+      visibility: hidden;
+    }
+  }
+
+  @keyframes cyber-status-pulse {
+    0%,
+    100% {
+      opacity: 1;
+      box-shadow: 0 0 0.5rem var(--cyber-green);
+    }
+
+    50% {
+      opacity: 0.55;
+      box-shadow: 0 0 1rem var(--cyber-green);
+    }
+  }
+}

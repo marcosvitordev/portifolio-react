@@ -1,6 +1,6 @@
 # Marcos Vitor — Portfólio
 
-Portfólio profissional de **Marcos Vitor**, Analista de Sistemas e Desenvolvedor Full Stack. A aplicação apresenta trajetória, formação, tecnologias e projetos reais em uma experiência responsiva, acessível e preparada para temas claro e escuro.
+Portfólio profissional de **Marcos Vitor**, Analista de Sistemas e Desenvolvedor Full Stack. A aplicação apresenta trajetória, formação, tecnologias e projetos reais em uma experiência responsiva e acessível com tema cyber.
 
 [Acessar portfólio](https://marcosvitordev.netlify.app/) · [Reportar problema](https://github.com/marcosvitordev/portifolio-react/issues)
 
@@ -8,7 +8,7 @@ Portfólio profissional de **Marcos Vitor**, Analista de Sistemas e Desenvolvedo
 
 ## Funcionalidades
 
-- tema claro por padrão, troca manual para o modo escuro, persistência e prevenção de flash;
+- tema cyber consistente em todas as telas, com prevenção de flash;
 - navegação sticky, menu mobile, scroll spy, deep links e atalho para o conteúdo;
 - seções de experiência e formação baseadas no currículo existente;
 - tecnologias organizadas por categoria, com filtros e descrições;
@@ -115,7 +115,7 @@ O layout foi projetado com comportamento fluido e revisado nos pontos de referê
 - labels, estados `aria-*` e mensagens ao vivo no formulário;
 - nomes acessíveis para links e botões com ícone;
 - modal com gerenciamento de foco;
-- contraste para temas claro e escuro;
+- contraste e estados de foco acessíveis no tema cyber;
 - respeito a `prefers-reduced-motion`.
 
 Consulte [docs/ACCESSIBILITY.md](docs/ACCESSIBILITY.md) para a estratégia e o checklist manual.
@@ -132,7 +132,7 @@ npm run lint
 npm run build
 ```
 
-A suíte cobre Header, ThemeToggle, Hero, ProjectCard, ProjectFilters, Projects, modal, formulário e validação.
+A suíte cobre Header, Hero, ProjectCard, ProjectFilters, Projects, modal, formulário e validação.
 
 ## Deploy
 
@@ -156,3 +156,21 @@ Esta versão substitui incrementalmente a base Create React App por React + Vite
 ## Licença
 
 O repositório ainda não possui uma licença definida. Até que o proprietário escolha e adicione uma licença explícita, nenhum direito de reutilização é concedido por padrão.
+
+## Tema cyber (padrão)
+
+O portfólio usa exclusivamente o tema **cyber** (fundo azulado, neon verde/ciano, cenário synthwave). Os controles de tema claro e escuro foram removidos para manter a aparência e o layout consistentes em todas as seções. O tema é definido pelo `index.html` antes da renderização, sem flash.
+
+Referências de design em `docs/design/cyber-portfolio/`. Todo o CSS do tema fica em `src/styles/cyber.css`, sob `:root[data-theme='cyber']`. Os componentes ficam em `src/components/cyber/`.
+
+### Terminal interativo
+
+Botão de terminal no header. Comandos: `help`, `whoami`, `about`, `projects`, `skills`, `experience`, `education`, `contact`, `music`, `clear`. É uma lista fixa: não há `eval`, shell, requests nem acesso a dados do dispositivo.
+
+### Música ambiente
+
+O player usa `public/music/happy-nation.mp3` por padrão e tenta iniciar a reprodução automaticamente ao entrar. Se o navegador bloquear autoplay com som, ele tenta novamente no primeiro clique ou tecla. O cartão do player fica recolhido à direita; clique na seta para abrir os controles sem interromper a música. Use apenas arquivos de áudio que você tenha direito de publicar. Variáveis públicas (veja `.env.example`), em ordem de prioridade:
+
+- `VITE_MUSIC_AUDIO_URL`: URL `https://` (ou caminho `/...`) de um arquivo que você tenha direito de publicar. Habilita play/pause, mudo e volume (inicial 25%, persistido).
+
+O equalizador é decorativo e não representa sincronização com o áudio.

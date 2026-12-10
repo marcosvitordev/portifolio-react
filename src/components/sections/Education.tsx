@@ -1,10 +1,12 @@
 import { BookOpen, Clock3, GraduationCap } from 'lucide-react';
+import { CyberBackdrop } from '@/components/cyber/CyberBackdrop';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { certifications, education } from '@/data/education';
 
 export function Education() {
   return (
     <section className="section section--muted" id="education" aria-labelledby="education-title">
+      <CyberBackdrop variant="skyline" />
       <div className="container">
         <SectionHeading
           id="education-title"

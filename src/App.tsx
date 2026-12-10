@@ -1,4 +1,6 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useCallback, useState } from 'react';
+import { BootOverlay } from '@/components/cyber/BootOverlay';
+import { MusicPlayer } from '@/components/cyber/MusicPlayer';
 import { ScrollTop } from '@/components/common/ScrollTop';
 import { SkipLink } from '@/components/common/SkipLink';
 import { Footer } from '@/components/layout/Footer';
@@ -12,10 +14,16 @@ import { useInitialHashNavigation } from '@/hooks/useInitialHashNavigation';
 import './styles/components.css';
 import './styles/sections.css';
 import './styles/responsive.css';
-import './styles/classic.css';
+import './styles/cyber.css';
+import './styles/portfolio-layout.css';
 
 const Projects = lazy(() => import('@/components/sections/Projects'));
 const Contact = lazy(() => import('@/components/sections/Contact'));
+const InteractiveTerminal = lazy(() =>
+  import('@/components/cyber/InteractiveTerminal').then((module) => ({
+    default: module.InteractiveTerminal,
+  })),
+);
 
 function SectionFallback() {
   return (
@@ -27,11 +35,15 @@ function SectionFallback() {
 
 function App() {
   useInitialHashNavigation();
+  const [terminalOpen, setTerminalOpen] = useState(false);
+  const toggleTerminal = useCallback(() => setTerminalOpen((open) => !open), []);
+  const closeTerminal = useCallback(() => setTerminalOpen(false), []);
 
   return (
     <>
       <SkipLink />
-      <Header />
+      <BootOverlay />
+      <Header terminalOpen={terminalOpen} onToggleTerminal={toggleTerminal} />
       <main id="main-content">
         <Hero />
         <About />
@@ -47,6 +59,12 @@ function App() {
       </main>
       <Footer />
       <ScrollTop />
+      <MusicPlayer />
+      {terminalOpen ? (
+        <Suspense fallback={null}>
+          <InteractiveTerminal onClose={closeTerminal} />
+        </Suspense>
+      ) : null}
     </>
   );
 }

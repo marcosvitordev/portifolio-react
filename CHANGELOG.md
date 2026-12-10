@@ -2,6 +2,19 @@
 
 Todas as mudanças relevantes deste projeto são documentadas aqui.
 
+## [Não lançado]
+
+### Adicionado
+
+- tema cyber como padrão (tokens, hero com retrato HUD, cenário SVG/CSS, chuva de código em canvas);
+- terminal interativo opcional, abertura de boot opcional e mini-player de música opcional;
+- botão de tema cyber/clássico com preferência persistente e estado de tema compartilhado;
+- imagens principais em WebP; CSP com `media-src` e `frame-src` para o embed oficial.
+
+### Alterado
+
+- testes de projetos atualizados para refletir os dados atuais (Centro Pokémon não está mais ativo).
+
 ## [2.0.0] — 2026-08-12
 
 ### Adicionado

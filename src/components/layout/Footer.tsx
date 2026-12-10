@@ -47,6 +47,9 @@ export function Footer() {
           © {new Date().getFullYear()} {SITE.name}. Todos os direitos reservados.
         </p>
         <p>Feito no Acre, Brasil.</p>
+        <p className="footer-status cyber-only" aria-hidden="true">
+          <i /> sistema online
+        </p>
       </div>
     </footer>
   );

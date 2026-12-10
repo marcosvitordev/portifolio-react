@@ -6,16 +6,13 @@ export const experiences: Experience[] = [
     role: 'Fundador e Desenvolvedor Full Stack',
     organization: 'Axion Software',
     period: '2026 — Atualmente',
-    description:
-      'Desenvolvimento de soluções digitais, sistemas personalizados e produtos SaaS.',
+    description: 'Desenvolvimento de soluções digitais, sistemas personalizados e produtos SaaS.',
     highlights: [
       'Desenvolvimento e arquitetura de software.',
       'Automação de processos e integração de APIs.',
       'Gestão de projetos e infraestrutura.',
     ],
-    technologies: [
-      'Next.js', 'Node.js', 'TypeScript', 'PostgreSQL', 'Docker',
-    ],
+    technologies: ['Next.js', 'Node.js', 'TypeScript', 'PostgreSQL', 'Docker'],
   },
   {
     id: 'instituto-cuidar-mais',
@@ -29,9 +26,7 @@ export const experiences: Experience[] = [
       'Digitalização de processos e gestão de saúde.',
       'Gerenciamento de infraestrutura e banco de dados.',
     ],
-    technologies: [
-      'Next.js', 'React', 'Node.js', 'TypeScript', 'MySQL',
-    ],
+    technologies: ['Next.js', 'React', 'Node.js', 'TypeScript', 'MySQL'],
   },
   {
     id: 'professor-informatica-ieptec',
@@ -45,11 +40,7 @@ export const experiences: Experience[] = [
       'Elaboração de materiais didáticos, atividades e avaliações.',
       'Desenvolvimento de plataforma educacional para acompanhamento dos alunos.',
     ],
-    technologies: [
-      'Informática Aplicada',
-      'EdTech',
-      'Desenvolvimento Web',
-    ],
+    technologies: ['Informática Aplicada', 'EdTech', 'Desenvolvimento Web'],
   },
   {
     id: 'irrigacao-automatizada-ifac',
@@ -58,10 +49,7 @@ export const experiences: Experience[] = [
     period: 'Novembro de 2024 — Maio de 2025',
     description:
       'Desenvolvimento de soluções de automação e monitoramento aplicadas à agricultura.',
-    highlights: [
-      'Automação de sistemas de irrigação.',
-      'Prototipagem e integração de sensores.',
-    ],
+    highlights: ['Automação de sistemas de irrigação.', 'Prototipagem e integração de sensores.'],
     technologies: ['Arduino', 'IoT', 'Eletrônica', 'Automação'],
   },
   {
@@ -69,8 +57,7 @@ export const experiences: Experience[] = [
     role: 'Monitor de Tecnologia',
     organization: 'Espaço 4.0 / LabMaker — IFAC',
     period: 'Abril de 2023 — Dezembro de 2024',
-    description:
-      'Atuação em projetos de inovação tecnológica, robótica e cultura maker.',
+    description: 'Atuação em projetos de inovação tecnológica, robótica e cultura maker.',
     highlights: [
       'Desenvolvimento de projetos tecnológicos.',
       'Modelagem 3D e prototipagem.',
@@ -83,8 +70,7 @@ export const experiences: Experience[] = [
     role: 'Professor de Informática',
     organization: 'Centro de Estudo Sena',
     period: 'Janeiro de 2023 — Novembro de 2024',
-    description:
-      'Ensino de informática e desenvolvimento de soluções digitais para a instituição.',
+    description: 'Ensino de informática e desenvolvimento de soluções digitais para a instituição.',
     highlights: [
       'Capacitação em ferramentas digitais.',
       'Desenvolvimento de site institucional.',
@@ -97,8 +83,7 @@ export const experiences: Experience[] = [
     role: 'Monitor de Lógica de Programação',
     organization: 'Instituto Federal do Acre — IFAC',
     period: 'Abril de 2022 — Dezembro de 2022',
-    description:
-      'Orientação acadêmica em algoritmos e fundamentos da programação.',
+    description: 'Orientação acadêmica em algoritmos e fundamentos da programação.',
     highlights: [
       'Acompanhamento e orientação de estudantes.',
       'Resolução de exercícios de programação.',

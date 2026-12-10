@@ -19,14 +19,8 @@ describe('Header', () => {
     await user.click(screen.getByRole('link', { name: 'Contato' }));
     expect(toggle).toHaveAttribute('aria-expanded', 'false');
   });
-
-  it('persiste a preferência quando o tema é alternado', async () => {
-    const user = userEvent.setup();
-    document.documentElement.dataset.theme = 'light';
+  it('mantém o tema cyber sem controles de alternância', () => {
     render(<Header />);
-
-    await user.click(screen.getByRole('button', { name: /ativar tema escuro/i }));
-    expect(document.documentElement.dataset.theme).toBe('dark');
-    expect(localStorage.getItem('marcos-portfolio-theme')).toBe('dark');
+    expect(screen.queryByRole('button', { name: /tema/i })).not.toBeInTheDocument();
   });
 });

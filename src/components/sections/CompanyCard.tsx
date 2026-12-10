@@ -1,12 +1,12 @@
 import { ArrowRight, BriefcaseBusiness } from 'lucide-react';
-import axionLogo from '@/assets/axion-software.png';
+import axionLogo from '@/assets/axion-software.webp';
 
 export function CompanyCard() {
   return (
     <article className="company-card" id="axion-software" aria-labelledby="company-title">
       <div className="company-identity">
         <div className="company-logo">
-          <img src={axionLogo} alt="Axion Software" width="1254" height="1254" loading="lazy" />
+          <img src={axionLogo} alt="Axion Software" width="640" height="640" loading="lazy" />
         </div>
         <span className="company-badge">
           <BriefcaseBusiness size={16} aria-hidden="true" /> Atuação como PJ
