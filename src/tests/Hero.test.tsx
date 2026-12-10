@@ -20,5 +20,6 @@ describe('Hero', () => {
       'href',
       'https://www.linkedin.com/in/marcosvitor0/',
     );
+    expect(screen.queryByText(/segurança da informação|ethical hacker/i)).not.toBeInTheDocument();
   });
 });

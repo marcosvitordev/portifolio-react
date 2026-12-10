@@ -36,8 +36,8 @@ export function Hero() {
             </h1>
             <p className="hero-role">Desenvolvedor Full Stack</p>
             <p className="hero-lead">
-              Desenvolvedor de software, entusiasta de tecnologia e segurança da informação, focado
-              em criar soluções robustas, seguras e de alto impacto.
+              Desenvolvedor de software focado em criar soluções robustas e de alto impacto para
+              desafios reais.
             </p>
 
             <div className="hero-actions">
@@ -105,7 +105,7 @@ export function Hero() {
               <dt>
                 <Globe aria-hidden="true" size={14} />
               </dt>
-              <dd>Ethical Hacker (Estudos) · Brasil</dd>
+              <dd>Sistemas e SaaS · Brasil</dd>
             </div>
             <div>
               <dt>status</dt>
