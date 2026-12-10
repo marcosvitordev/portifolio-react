@@ -2012,12 +2012,6 @@
     }
   }
 
-  @keyframes cyber-ring-rotate {
-    to {
-      transform: rotate(360deg);
-    }
-  }
-
   @keyframes cyber-data-flow {
     to {
       background-position: 0 200%;
@@ -2077,5 +2071,19 @@
       opacity: 0.55;
       box-shadow: 0 0 1rem var(--cyber-green);
     }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 719px) {
+  :root[data-theme='cyber'] .hero-visual .hud-ring--dash {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: cyber-ring-rotate 32s linear infinite;
+  }
+}
+
+@keyframes cyber-ring-rotate {
+  to {
+    transform: rotate(360deg);
   }
 }
