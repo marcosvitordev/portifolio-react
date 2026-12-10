@@ -24,31 +24,33 @@ export function Hero() {
       <div className="hero-grid container">
         {/* Coluna esquerda: conteúdo */}
         <div className="hero-copy">
-          <p className="hero-intro">
-            <span className="cyber-only" aria-hidden="true">
-              //{' '}
-            </span>
-            PORTFOLIO
-          </p>
-          <h1 id="hero-title">
-            Marcos <span className="accent-text">Vitor</span>
-          </h1>
-          <p className="hero-role">Desenvolvedor Full Stack</p>
-          <p className="hero-lead">
-            Desenvolvedor de software, entusiasta de tecnologia e segurança da informação, focado em
-            criar soluções robustas, seguras e de alto impacto.
-          </p>
+          <div className="hero-text">
+            <p className="hero-intro">
+              <span className="cyber-only" aria-hidden="true">
+                //{' '}
+              </span>
+              PORTFOLIO
+            </p>
+            <h1 id="hero-title">
+              Marcos <span className="accent-text">Vitor</span>
+            </h1>
+            <p className="hero-role">Desenvolvedor Full Stack</p>
+            <p className="hero-lead">
+              Desenvolvedor de software, entusiasta de tecnologia e segurança da informação, focado
+              em criar soluções robustas, seguras e de alto impacto.
+            </p>
 
-          <div className="hero-actions">
-            <a className="button button--primary" href="#projects">
-              <SquareTerminal className="cyber-only" aria-hidden="true" /> Ver projetos
-            </a>
-            <a className="button button--secondary" href="#contact">
-              <MessageCircle aria-hidden="true" /> Diga olá
-            </a>
-            <a className="text-link" href={resume} download="Curriculo-Marcos-Vitor.pdf">
-              <Download size={17} aria-hidden="true" /> Currículo
-            </a>
+            <div className="hero-actions">
+              <a className="button button--primary" href="#projects">
+                <SquareTerminal className="cyber-only" aria-hidden="true" /> Ver projetos
+              </a>
+              <a className="button button--secondary" href="#contact">
+                <MessageCircle aria-hidden="true" /> Diga olá
+              </a>
+              <a className="text-link" href={resume} download="Curriculo-Marcos-Vitor.pdf">
+                <Download size={17} aria-hidden="true" /> Currículo
+              </a>
+            </div>
           </div>
 
           <ul className="hero-social-icons" aria-label="Redes sociais">

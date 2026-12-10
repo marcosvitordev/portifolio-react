@@ -96,6 +96,12 @@
   text-align: left;
 }
 
+:root[data-theme='cyber'] .hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
 :root[data-theme='cyber'] .hero-intro {
   margin: 0;
   font-size: 0.62rem;
@@ -1303,7 +1309,33 @@
   }
 
   :root[data-theme='cyber'] .hero-grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: 2rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    row-gap: 1.5rem;
+  }
+
+  :root[data-theme='cyber'] .hero-copy {
+    display: contents;
+  }
+
+  :root[data-theme='cyber'] .hero-text {
+    grid-column: 1 / -1;
+    align-items: center;
+    text-align: center;
+  }
+
+  :root[data-theme='cyber'] .hero-social-icons {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 0;
+  }
+
+  :root[data-theme='cyber'] .hero-social-icons a {
+    width: 2rem;
+    height: 2rem;
   }
 
   :root[data-theme='cyber'] .hero h1 {
@@ -1312,19 +1344,16 @@
   }
 
   :root[data-theme='cyber'] .hero-visual {
-    width: min(70vw, 15rem);
+    grid-column: 2;
+    grid-row: 2;
+    width: min(100%, 15rem);
     margin: 0;
     justify-self: center;
   }
 
   :root[data-theme='cyber'] .hero-info-panel {
-    grid-column: 1;
-    grid-row: auto;
-  }
-
-  :root[data-theme='cyber'] .hero-visual {
-    grid-column: 1;
-    grid-row: auto;
+    grid-column: 1 / -1;
+    grid-row: 3;
   }
 
   :root[data-theme='cyber'] .section > .container,
@@ -1403,6 +1432,25 @@
     display: grid;
     grid-column: 1 / -1;
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  :root[data-theme='cyber'] .projects-showcase {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :root[data-theme='cyber'] .project-filters {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+
+  :root[data-theme='cyber'] .project-filters .search-field {
+    width: 100%;
+    min-width: 0;
+  }
+
+  :root[data-theme='cyber'] .project-filters .filter-row {
+    flex-wrap: wrap;
+    overflow: visible;
   }
 
   :root[data-theme='cyber'] .skills-grid {

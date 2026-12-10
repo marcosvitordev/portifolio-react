@@ -13,5 +13,12 @@ describe('Hero', () => {
     expect(screen.getByRole('link', { name: /diga olá/i })).toHaveAttribute('href', '#contact');
     expect(screen.getByRole('link', { name: /currículo/i })).toHaveAttribute('download');
     expect(screen.getByAltText(/marcos vitor sorrindo/i)).toHaveAttribute('fetchpriority', 'high');
+    expect(screen.getByRole('list', { name: /redes sociais/i })).toContainElement(
+      screen.getByRole('link', { name: 'GitHub' }),
+    );
+    expect(screen.getByRole('link', { name: 'LinkedIn' })).toHaveAttribute(
+      'href',
+      'https://www.linkedin.com/in/marcosvitor0/',
+    );
   });
 });
